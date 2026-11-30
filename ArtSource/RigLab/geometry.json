@@ -1,0 +1,48 @@
+{
+  "strideDuration": 0.5833333333333334,
+  "noseRangeCm": [
+    153.9,
+    167.0
+  ],
+  "noseToSurfaceErrorMaxCm": 0.86,
+  "eyeBoundsCm": [
+    [
+      31.8,
+      2.2,
+      207.91
+    ],
+    [
+      45.14,
+      7.44,
+      215.45
+    ]
+  ],
+  "hoofFloorMinCm": -1.94,
+  "contacts": {
+    "Horse_Hoof_back_R": {
+      "landPhases": [
+        0.5916666666666667
+      ],
+      "strideFromPlantedHoofM": 4.1
+    },
+    "Horse_Hoof_back_L": {
+      "landPhases": [
+        0.75
+      ],
+      "strideFromPlantedHoofM": 4.06
+    },
+    "Horse_Hoof_R": {
+      "landPhases": [
+        0.975
+      ],
+      "strideFromPlantedHoofM": 3.78
+    },
+    "Horse_Hoof_L": {
+      "landPhases": [
+        0.16666666666666666
+      ],
+      "strideFromPlantedHoofM": 3.97
+    }
+  },
+  "medianStrideM": 4.01
+}

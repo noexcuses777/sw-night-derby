@@ -1,0 +1,10 @@
+SW Night Derby — art and sound credits
+
+Horse, human, gallop, coat textures and vegetation based on 0 A.D. art by Wildfire Games (https://wildfiregames.com/). Source art licensed CC BY-SA 3.0 Unported (https://creativecommons.org/licenses/by-sa/3.0/). GLB conversion by CodePawl. The SW Night Derby adaptations to these artworks, including rig, tack, costume, gesture, coat and tree meshes and their renders, use the same licence. Some original textures used with permission from CGTextures.
+Source: https://gitea.wildfiregames.com/0ad/0ad/src/commit/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/art
+
+Dirt, grass and sky images from Poly Haven (CC0): Raked Dirt, Leafy Grass and Kloppenheim 03. https://polyhaven.com/license
+Infield lawn material from ambientCG, Grass 005 by Lennart Demes, CC0 1.0. https://ambientcg.com/view?id=Grass005
+Orchestral source samples: Versilian Studios and contributors, VSCO 2 Community Edition (CC0). Horse whinny by Hü (public domain), applause recording by eXpl0it3r (CC0). Original score and arrangement for SW Night Derby.
+Noto Sans KR. SIL Open Font License 1.1. Full font licence accompanies the font in Content/UI/OFL-NotoSansKR.txt.
+

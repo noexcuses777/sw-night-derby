@@ -1,0 +1,83 @@
+[
+  {
+    "name": "raked_dirt",
+    "channel": "diffuse",
+    "file": "raked_dirt_diff_2k.jpg",
+    "bytes": 3254358,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/raked_dirt/raked_dirt_diff_2k.jpg",
+    "md5": "96216ff3b3660964dbe8f4e713c6b441"
+  },
+  {
+    "name": "raked_dirt",
+    "channel": "nor_dx",
+    "file": "raked_dirt_nor_dx_2k.jpg",
+    "bytes": 5414026,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/raked_dirt/raked_dirt_nor_dx_2k.jpg",
+    "md5": "b1f36075b482ec047a811c9290ca0384"
+  },
+  {
+    "name": "raked_dirt",
+    "channel": "rough",
+    "file": "raked_dirt_rough_2k.jpg",
+    "bytes": 1253571,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/raked_dirt/raked_dirt_rough_2k.jpg",
+    "md5": "7b21e51ceaecc929210359e0713b4a42"
+  },
+  {
+    "name": "leafy_grass",
+    "channel": "diffuse",
+    "file": "leafy_grass_diff_2k.jpg",
+    "bytes": 4766204,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+    "md5": "8014f4dace676a62ed71b3dd76119dae"
+  },
+  {
+    "name": "leafy_grass",
+    "channel": "nor_dx",
+    "file": "leafy_grass_nor_dx_2k.jpg",
+    "bytes": 6049495,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_dx_2k.jpg",
+    "md5": "82936efe4dd20543414cb55d47a9f53c"
+  },
+  {
+    "name": "leafy_grass",
+    "channel": "rough",
+    "file": "leafy_grass_rough_2k.jpg",
+    "bytes": 2274652,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_rough_2k.jpg",
+    "md5": "b5c551ed91162aab5afbfb03b73ae3f5"
+  },
+  {
+    "name": "field_lawn",
+    "channel": "diffuse",
+    "file": "field_lawn_diff_2k.jpg",
+    "bytes": 7710363,
+    "url": "https://ambientcg.com/get?file=Grass005_2K-JPG.zip",
+    "member": "Grass005_2K-JPG_Color.jpg",
+    "md5": "651268608f7c39ab6863dab328d4fe96",
+    "author": "ambientCG / Lennart Demes",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "field_lawn",
+    "channel": "nor_dx",
+    "file": "field_lawn_nor_dx_2k.jpg",
+    "bytes": 9636597,
+    "url": "https://ambientcg.com/get?file=Grass005_2K-JPG.zip",
+    "member": "Grass005_2K-JPG_NormalDX.jpg",
+    "md5": "b8c5d11cf3b5be88d238f8e57134a104",
+    "author": "ambientCG / Lennart Demes",
+    "license": "CC0 1.0"
+  },
+  {
+    "name": "field_lawn",
+    "channel": "rough",
+    "file": "field_lawn_rough_2k.jpg",
+    "bytes": 3473702,
+    "url": "https://ambientcg.com/get?file=Grass005_2K-JPG.zip",
+    "member": "Grass005_2K-JPG_Roughness.jpg",
+    "md5": "8649e221cae0037ca86037f555a95ede",
+    "author": "ambientCG / Lennart Demes",
+    "license": "CC0 1.0"
+  }
+]

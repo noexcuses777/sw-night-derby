@@ -1,0 +1,93 @@
+{
+  "mesh": "Tessalian_horse",
+  "triangles": 1682,
+  "total_uv_charts": 8,
+  "chart_sizes_desc": [
+    1019396,
+    267194,
+    206254,
+    55211,
+    11422,
+    11373,
+    7035,
+    1131
+  ],
+  "covered_texels": 1579016,
+  "conflict_texels": 0,
+  "small_chart_texels": 1131,
+  "unrelated_overlap_max_m": 0.0,
+  "directional_bundles": 58088,
+  "crosswise_to_lengthwise_height_slope_rms": 3.1763,
+  "reserve_eye_source_texels": [
+    48.4,
+    63.1,
+    6.1,
+    3.1
+  ],
+  "original_coat_sha256": {
+    "horse_bay_02.png": "a31e509d38c719ff062b889ff5c18e4551779b3980e239e79a25092bfc280ed9",
+    "horse_black.png": "75a37dfb093e47cda8908e0efe94ab94b850107db8dc77feb41adbc4eb67f91c",
+    "horse_brown.png": "2d904d59bdfe8097bc8270f8c96d9bd5533fb4be5a2091013ca0e442352a91b2",
+    "horse_cherrybay.png": "37ae9a32f0180071ed5e37bfd073c8a5332f17db192fadfaba394b834f4c3aac",
+    "horse_dark_chestnut.png": "c1d05ce878b39ac8a4d1a3ec43fd01d2c8a1d97e8f720fc63dce74aa1b3de7fb",
+    "horse_gray.png": "ae0058cef8a817efa3aa3b05b1d1a16cf0369ceb7a71a87a25d832b920a41764",
+    "horse_skewbald.png": "c9546cf53fad4cc9c129adb44f373aabed6d3476f7fcbc4391d10955d3fa60c8",
+    "horse_white.png": "05370c4f648388a12eba78a8a2c3da866d95ad0b721e47672a46eed8b9ca14a7"
+  },
+  "filtered_normal_change_deg_median_p90_p99": {
+    "0": {
+      "50": 3.303,
+      "90": 8.193,
+      "99": 13.83
+    },
+    "1": {
+      "50": 2.461,
+      "90": 6.101,
+      "99": 10.619
+    },
+    "2": {
+      "50": 1.22,
+      "90": 3.095,
+      "99": 5.623
+    },
+    "3": {
+      "50": 0.449,
+      "90": 1.119,
+      "99": 2.024
+    },
+    "4": {
+      "50": 0.166,
+      "90": 0.408,
+      "99": 0.736
+    },
+    "5": {
+      "50": 0.066,
+      "90": 0.171,
+      "99": 0.345
+    }
+  },
+  "roughness_by_group_p10_p50_p90": {
+    "head": [
+      0.573,
+      0.651,
+      0.663
+    ],
+    "neck": [
+      0.627,
+      0.639,
+      0.655
+    ],
+    "legs": [
+      0.529,
+      0.702,
+      0.71
+    ],
+    "trunk": [
+      0.663,
+      0.694,
+      0.741
+    ]
+  },
+  "roughness_reserve_max_error": 0.00039207935333251953,
+  "exported_roughness_mean_abs_quantisation": 0.0008487414626706211
+}

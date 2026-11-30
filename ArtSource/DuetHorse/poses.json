@@ -1,0 +1,26 @@
+{
+  "DuetWait": {
+    "frames": 49,
+    "groundMinM": 0.003,
+    "helmetMaxM": 1.7167,
+    "lowestPoseHeightM": 1.7126
+  },
+  "DuetSprint": {
+    "frames": 25,
+    "groundMinM": 0.003,
+    "helmetMaxM": 1.7145,
+    "lowestPoseHeightM": 1.5949
+  },
+  "DuetFrontFall": {
+    "frames": 205,
+    "groundMinM": -0.0004,
+    "helmetMaxM": 1.9955,
+    "lowestPoseHeightM": 0.6751
+  },
+  "DuetRearFall": {
+    "frames": 205,
+    "groundMinM": 0.0017,
+    "helmetMaxM": 2.0103,
+    "lowestPoseHeightM": 0.7003
+  }
+}

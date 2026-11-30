@@ -1,0 +1,32 @@
+{
+  "Horse": {
+    "original_bones": 71,
+    "bones": 79,
+    "weighted_vertices": {
+      "Horse_Hand_L": 116,
+      "Horse_Foot_L": 121,
+      "Horse_Forearm_L": 115,
+      "Horse_Shin_L": 102,
+      "Horse_Hand_R": 116,
+      "Horse_Foot_R": 121,
+      "Horse_Forearm_R": 115,
+      "Horse_Shin_R": 102
+    },
+    "original_surface_vertices": 1013,
+    "surface_vertices": 3702
+  },
+  "Rider": {
+    "original_bones": 30,
+    "bones": 36,
+    "weighted_vertices": {
+      "forearm_L": 83,
+      "leg_L": 97,
+      "arm_L": 112,
+      "forearm_R": 83,
+      "leg_R": 97,
+      "arm_R": 112
+    },
+    "original_surface_vertices": 781,
+    "surface_vertices": 2659
+  }
+}

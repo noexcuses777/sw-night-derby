@@ -1,0 +1,83 @@
+[
+  {
+    "key": "zebra-2",
+    "label": "Tempo",
+    "materials": {
+      "M_Tempo_00": {
+        "base": "Tempo_0_Coat.png",
+        "masked": false
+      }
+    },
+    "riderScale": 0.94,
+    "contacts": [
+      0.375,
+      0.125,
+      0.875,
+      0.75
+    ],
+    "seat": [
+      -8.0,
+      0.0,
+      156.87
+    ],
+    "nose": [
+      160.25,
+      0.0,
+      142.38
+    ]
+  },
+  {
+    "key": "elephant-african-bush",
+    "label": "Tuba",
+    "materials": {
+      "M_Tuba_00": {
+        "base": "Tuba_0_Coat.png",
+        "masked": false
+      }
+    },
+    "riderScale": 0.81,
+    "contacts": [
+      0.1,
+      0.0,
+      0.85,
+      0.45
+    ],
+    "seat": [
+      -27.0,
+      0.0,
+      122.95
+    ],
+    "nose": [
+      207.09,
+      0.0,
+      88.69
+    ]
+  },
+  {
+    "key": "bull",
+    "label": "Bell",
+    "materials": {
+      "M_Bell_00": {
+        "base": "Bell_0_Coat.png",
+        "masked": false
+      }
+    },
+    "riderScale": 0.86,
+    "contacts": [
+      0.7,
+      0.55,
+      0.8,
+      0.65
+    ],
+    "seat": [
+      -17.0,
+      0.0,
+      126.43
+    ],
+    "nose": [
+      158.21,
+      0.0,
+      138.3
+    ]
+  }
+]

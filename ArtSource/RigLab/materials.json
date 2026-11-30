@@ -1,0 +1,156 @@
+{
+  "horse_brown": {
+    "base": "horse_brown.png",
+    "rgb": [
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "mask": false,
+    "normal": "CoatMicroNormal_GL.png",
+    "roughness_map": "CoatMicroRoughness.png",
+    "role": "coat"
+  },
+  "hair_brown": {
+    "base": "hair_brown.png",
+    "rgb": [
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "mask": true,
+    "normal": "hair_norm.png"
+  },
+  "hele_a": {
+    "base": "hele_a.png",
+    "rgb": [
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "mask": false
+  },
+  "Silks": {
+    "rgb": [
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "mask": false,
+    "base": "Silks_BaseColor.png",
+    "role": "silk"
+  },
+  "Peak": {
+    "rgb": [
+      0.038,
+      0.027,
+      0.021
+    ],
+    "roughness": 0.55,
+    "metallic": 0,
+    "mask": false
+  },
+  "SilkGold": {
+    "rgb": [
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "mask": false,
+    "base": "SilkGold_BaseColor.png"
+  },
+  "Breeches": {
+    "rgb": [
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "mask": false,
+    "base": "Breeches_BaseColor.png"
+  },
+  "BootLeather": {
+    "rgb": [
+      0.035,
+      0.023,
+      0.018
+    ],
+    "roughness": 0.39,
+    "metallic": 0,
+    "mask": false
+  },
+  "Glove": {
+    "rgb": [
+      0.09,
+      0.058,
+      0.038
+    ],
+    "roughness": 0.68,
+    "metallic": 0,
+    "mask": false
+  },
+  "SaddleLeather": {
+    "rgb": [
+      0.1,
+      0.043,
+      0.023
+    ],
+    "roughness": 0.59,
+    "metallic": 0,
+    "mask": false
+  },
+  "SaddleCloth": {
+    "rgb": [
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "mask": false,
+    "base": "SaddleCloth_BaseColor.png",
+    "role": "cloth"
+  },
+  "BitMetal": {
+    "rgb": [
+      0.47,
+      0.43,
+      0.32
+    ],
+    "roughness": 0.32,
+    "metallic": 0.78,
+    "mask": false
+  },
+  "DerbyIris": {
+    "base": "DerbyIris.png",
+    "rgb": [
+      1,
+      1,
+      1
+    ],
+    "roughness": 0.155,
+    "metallic": 0,
+    "mask": false
+  },
+  "DerbyLid": {
+    "rgb": [
+      0.033,
+      0.016,
+      0.012
+    ],
+    "roughness": 0.39,
+    "metallic": 0,
+    "mask": false
+  }
+}

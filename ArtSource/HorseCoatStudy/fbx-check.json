@@ -1,0 +1,64 @@
+{
+  "application": "3.3.21",
+  "action": "StudyHorse|Scene",
+  "frame_range": [
+    1.0,
+    15.0
+  ],
+  "sampled_frames": [
+    0,
+    1,
+    4,
+    8,
+    12
+  ],
+  "mesh_count": 5,
+  "bone_count": 20,
+  "root_bones": [
+    "CourseOrigin"
+  ],
+  "max_bidirectional_nearest_vertex_error_m": {
+    "CandidateBody": 1.3174683317629388e-06,
+    "CandidateMane": 1.2320803080001497e-06,
+    "CandidateTail": 1.6953304111666512e-06,
+    "Sphere": 1.2324125009399722e-06,
+    "Sphere.002": 1.2354715863693855e-06
+  },
+  "reimported_textures": {
+    "HorseMain4k00.png": {
+      "width": 2048,
+      "height": 2048,
+      "packed": true
+    },
+    "HorseMain4k00Norm00.p": {
+      "width": 2048,
+      "height": 2048,
+      "packed": true
+    },
+    "Hair12Main2k.png": {
+      "width": 2048,
+      "height": 2048,
+      "packed": true
+    },
+    "Hair12Main2kNorm.png": {
+      "width": 2048,
+      "height": 2048,
+      "packed": true
+    },
+    "Hair12Main2k.png.001": {
+      "width": 2048,
+      "height": 2048,
+      "packed": true
+    },
+    "eye_texture.bmp.001": {
+      "width": 400,
+      "height": 400,
+      "packed": true
+    },
+    "eye_texture.bmp.002": {
+      "width": 400,
+      "height": 400,
+      "packed": true
+    }
+  }
+}

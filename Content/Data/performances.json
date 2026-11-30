@@ -1,0 +1,10 @@
+[
+  {"number": 1, "rider": "RiderCelebrate", "frames24": 98, "cue": 0.19},
+  {"number": 2, "rider": "RiderPapers", "frames24": 84, "cue": 0.26},
+  {"number": 3, "rider": "RiderCarrot", "horse": "HorseCarrot", "frames24": 98, "cue": 0.46},
+  {"number": 4, "rider": "RiderCape", "frames24": 84, "cue": 0.30},
+  {"number": 5, "rider": "RiderWave", "frames24": 84, "cue": 0.40},
+  {"number": 6, "rider": "RiderPedal", "frames24": 84, "cue": 0.31},
+  {"number": 7, "rider": "RiderFlag", "frames24": 84, "cue": 0.22},
+  {"number": 8, "rider": "RiderBow", "frames24": 70, "cue": 0.27}
+]

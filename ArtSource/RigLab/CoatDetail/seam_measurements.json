@@ -1,0 +1,15 @@
+{
+  "physical_split_uv_edges": 166,
+  "paired_probe_points": 498,
+  "sample_offset_texels": 1,
+  "max_angular_change_on_either_side_deg_p50_p95_max": [
+    0.2238,
+    1.274,
+    3.4271
+  ],
+  "roughness_across_sides_abs_p50_p95_max": [
+    0.0,
+    0.0022,
+    0.0378
+  ]
+}

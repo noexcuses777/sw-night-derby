@@ -1,0 +1,14 @@
+{
+  "riderAtOrigin": true,
+  "riderOffsetCm": [0, 0, 0],
+  "meshOffsetCm": [0, 0, 0],
+  "meshPitchYawRoll": [0, 0, 0],
+  "strideMeters": 4.05,
+  "noseOffsetCm": 160,
+  "headBone": "head",
+  "eyeSocket": "CameraEye",
+  "seatSocket": "prop_saddle",
+  "noseSocket": "PhotoNose",
+  "hoofBones": ["Horse_Hoof_L", "Horse_Hoof_R", "Horse_Hoof_back_L", "Horse_Hoof_back_R"],
+  "contacts": [0.1667, 0.9750, 0.7500, 0.5917]
+}

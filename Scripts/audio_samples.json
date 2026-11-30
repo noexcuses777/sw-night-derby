@@ -1,0 +1,229 @@
+{
+  "revision": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "samples": [
+    {
+      "group": "Trumpet",
+      "key": "G3",
+      "file": "Trumpet-G3.wav",
+      "source": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_G3_v3_rr1.wav",
+      "git_blob": "a301819024fe8d1fb8cdf86f9b5d0d8121c8c073",
+      "size": 1638452
+    },
+    {
+      "group": "Trumpet",
+      "key": "D4",
+      "file": "Trumpet-D4.wav",
+      "source": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_D4_v3_rr1.wav",
+      "git_blob": "815560ece9f2e8d0ad6a33ba24a014345ea59814",
+      "size": 1422408
+    },
+    {
+      "group": "Trumpet",
+      "key": "A4",
+      "file": "Trumpet-A4.wav",
+      "source": "Brass/Trumpet/sus/Sum_SHTrumpet_sus_A4_v3_rr1.wav",
+      "git_blob": "bbdc0773c636c611b953ed1383f8cf1eb6b53b38",
+      "size": 1730412
+    },
+    {
+      "group": "Mute",
+      "key": "G#3",
+      "file": "Mute-G#3.wav",
+      "source": "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_G#3_v1_rr1.wav",
+      "git_blob": "3f2579627d5bc4d2411d40ce5e210ada07fc46a2",
+      "size": 932212
+    },
+    {
+      "group": "Mute",
+      "key": "D4",
+      "file": "Mute-D4.wav",
+      "source": "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D4_v1_rr1.wav",
+      "git_blob": "678536700d07c4f1f641e59560620be20afb045a",
+      "size": 1608288
+    },
+    {
+      "group": "Horn",
+      "key": "F2",
+      "file": "Horn-F2.wav",
+      "source": "Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav",
+      "git_blob": "37655b24ac23b96a47a6bb75c091bedef6913632",
+      "size": 2558276
+    },
+    {
+      "group": "Horn",
+      "key": "C3",
+      "file": "Horn-C3.wav",
+      "source": "Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav",
+      "git_blob": "9f89dc248404a1a1e0240035ac5fa55c89e9c9cd",
+      "size": 2240888
+    },
+    {
+      "group": "Trombone",
+      "key": "F2",
+      "file": "Trombone-F2.wav",
+      "source": "Brass/Tenor Trombone/stac/tenortbn_stac_F2_v2_rr1.wav",
+      "git_blob": "7fb521ee3cc17335cc454359f8801d7211598c84",
+      "size": 164096
+    },
+    {
+      "group": "Trombone",
+      "key": "D3",
+      "file": "Trombone-D3.wav",
+      "source": "Brass/Tenor Trombone/stac/tenortbn_stac_D3_v2_rr1.wav",
+      "git_blob": "5bda44b54bb60e7e1e681319928394b47a5eef5a",
+      "size": 262148
+    },
+    {
+      "group": "Strings",
+      "key": "D3",
+      "file": "Strings-D3.wav",
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav",
+      "git_blob": "4894f893f93143180d5234212d0440110dac0b8f",
+      "size": 311850
+    },
+    {
+      "group": "Strings",
+      "key": "A3",
+      "file": "Strings-A3.wav",
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav",
+      "git_blob": "fb4ac5e085c3d9e4a0623247a74004cbd8881f9b",
+      "size": 213126
+    },
+    {
+      "group": "Strings",
+      "key": "E4",
+      "file": "Strings-E4.wav",
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr1.wav",
+      "git_blob": "f95512f43f61703daa2c436071627ef6b7bb6a9d",
+      "size": 106314
+    },
+    {
+      "group": "Strings",
+      "key": "B4",
+      "file": "Strings-B4.wav",
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr1.wav",
+      "git_blob": "d91c54ffcecbef31708a0a9439907945f9843a08",
+      "size": 199926
+    },
+    {
+      "group": "Bass",
+      "key": "G0",
+      "file": "Bass-G0.wav",
+      "source": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav",
+      "git_blob": "45d11b0a0545d59407f740b938461b205e8c91cb",
+      "size": 169640
+    },
+    {
+      "group": "Bass",
+      "key": "D1",
+      "file": "Bass-D1.wav",
+      "source": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav",
+      "git_blob": "623693ad1479a3e1da230fe62b8d012406412d86",
+      "size": 856252
+    },
+    {
+      "group": "Bass",
+      "key": "C#2",
+      "file": "Bass-C#2.wav",
+      "source": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C#2_v1_rr1.wav",
+      "git_blob": "16b7ca596182a49fe693b81ed925df8d2fc1be59",
+      "size": 513824
+    },
+    {
+      "group": "Marimba",
+      "key": "F3",
+      "file": "Marimba-F3.wav",
+      "source": "Percussion/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav",
+      "git_blob": "646d1490ead56eaf0db10c96ac352c80d3275736",
+      "size": 1589876
+    },
+    {
+      "group": "Marimba",
+      "key": "C4",
+      "file": "Marimba-C4.wav",
+      "source": "Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+      "git_blob": "fe3ec22b99ed4afdd007d0107d925669e7e1d4c9",
+      "size": 1016564
+    },
+    {
+      "group": "Marimba",
+      "key": "G4",
+      "file": "Marimba-G4.wav",
+      "source": "Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+      "git_blob": "3c6ea81532f6924112581140e8f530e6cc45739d",
+      "size": 800102
+    },
+    {
+      "group": "Snare",
+      "key": "snare3_f_1",
+      "file": "Snare-snare3_f_1.wav",
+      "source": "VSCO 1 Percussion/drums/snare/drum3_marching/snare3_f_1.wav",
+      "git_blob": "186c6ea2555b04b944bdb61a8382e49721822172",
+      "size": 151684
+    },
+    {
+      "group": "Snare",
+      "key": "snare3_mp_1",
+      "file": "Snare-snare3_mp_1.wav",
+      "source": "VSCO 1 Percussion/drums/snare/drum3_marching/snare3_mp_1.wav",
+      "git_blob": "e812385dac5c4a6a92764f1798e326d4cb1a83e6",
+      "size": 112972
+    },
+    {
+      "group": "Snare",
+      "key": "snare3_p_2",
+      "file": "Snare-snare3_p_2.wav",
+      "source": "VSCO 1 Percussion/drums/snare/drum3_marching/snare3_p_2.wav",
+      "git_blob": "913a207a33b73ff73d6a3a58f58977e99b6927a8",
+      "size": 119422
+    },
+    {
+      "group": "Kick",
+      "key": "bdrum_muted_mf_1",
+      "file": "Kick-bdrum_muted_mf_1.wav",
+      "source": "VSCO 1 Percussion/drums/bass/bdrum_muted_mf_1.wav",
+      "git_blob": "9af68d83e0d8e6ecd83f5d6db0c6b62e521c6991",
+      "size": 768484
+    },
+    {
+      "group": "Cymbal",
+      "key": "susp_hit_woodmall_mp",
+      "file": "Cymbal-susp_hit_woodmall_mp.wav",
+      "source": "VSCO 1 Percussion/varMetal/Cymbals/susp/susp_hit_woodmall_mp.wav",
+      "git_blob": "b7926d3acaff825c1cf204fb22bb5644e6a19993",
+      "size": 2628862
+    },
+    {
+      "group": "Cymbal",
+      "key": "susp_hit_softmall_f",
+      "file": "Cymbal-susp_hit_softmall_f.wav",
+      "source": "VSCO 1 Percussion/varMetal/Cymbals/susp/susp_hit_softmall_f.wav",
+      "git_blob": "ffc95b2c8d10c05aa195871131c24c79aa7e3bbb",
+      "size": 1490614
+    },
+    {
+      "group": "Tom",
+      "key": "tenor_f_1",
+      "file": "Tom-tenor_f_1.wav",
+      "source": "VSCO 1 Percussion/drums/tenor/tenor_lower/tenor_f_1.wav",
+      "git_blob": "d01b47f59e05076c1f14e2eb7ce41f59f89db47d",
+      "size": 439828
+    },
+    {
+      "group": "Fall",
+      "key": "A#2",
+      "file": "Fall-A#2.wav",
+      "source": "Brass/OldTrombone/Fall/Trombone_Fall_A#2_1.wav",
+      "git_blob": "a928263a0b323ad0ecf228ea4fc237b313b9ed3b",
+      "size": 215036
+    },
+    {
+      "group": "License",
+      "key": "LICENSE",
+      "file": "LICENSE-VSCO.txt",
+      "source": "LICENSE",
+      "git_blob": "670154e3538863b2d9891fd5483160fbdfc89164",
+      "size": 6555
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "flora-trees-aleppo-pine",
+    "file_name": "engine/flora-trees-aleppo-pine/flora-trees-aleppo-pine.glb",
+    "source_url": "https://gitea.wildfiregames.com/0ad/0ad/src/commit/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/art/actors/flora/trees/aleppo_pine.xml",
+    "license": "CC BY-SA 3.0",
+    "authors": "Wildfire Games (https://www.wildfiregames.com/)",
+    "triangles": 1064
+  },
+  {
+    "id": "flora-trees-oak-new",
+    "file_name": "engine/flora-trees-oak-new/flora-trees-oak-new.glb",
+    "source_url": "https://gitea.wildfiregames.com/0ad/0ad/src/commit/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/art/actors/flora/trees/oak_new.xml",
+    "license": "CC BY-SA 3.0",
+    "authors": "Wildfire Games (https://www.wildfiregames.com/)",
+    "triangles": 1012
+  },
+  {
+    "id": "flora-trees-poplar",
+    "file_name": "engine/flora-trees-poplar/flora-trees-poplar.glb",
+    "source_url": "https://gitea.wildfiregames.com/0ad/0ad/src/commit/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/art/actors/flora/trees/poplar.xml",
+    "license": "CC BY-SA 3.0",
+    "authors": "Wildfire Games (https://www.wildfiregames.com/)",
+    "triangles": 296
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "key": "zebra-2",
+    "source": "https://gitea.wildfiregames.com/0ad/0ad/src/commit/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/art/actors/fauna/zebra_2.xml",
+    "author": "Wildfire Games (https://www.wildfiregames.com/)",
+    "license": "CC BY-SA 3.0",
+    "download": "https://huggingface.co/datasets/codepawl/0ad-art-glb/resolve/main/engine/fauna-zebra-2/fauna-zebra-2.glb",
+    "bytes": 615644,
+    "clips": [
+      "death",
+      "feeding",
+      "idle",
+      "run",
+      "walk"
+    ],
+    "sha256": "8659bf2af680b1256435d3b9350fd6090762f5c7b7ed164f51678bc4ea6c49e9"
+  },
+  {
+    "key": "elephant-african-bush",
+    "source": "https://gitea.wildfiregames.com/0ad/0ad/src/commit/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/art/actors/fauna/elephant_african_bush.xml",
+    "author": "Wildfire Games (https://www.wildfiregames.com/)",
+    "license": "CC BY-SA 3.0",
+    "download": "https://huggingface.co/datasets/codepawl/0ad-art-glb/resolve/main/engine/fauna-elephant-african-bush/fauna-elephant-african-bush.glb",
+    "bytes": 718712,
+    "clips": [
+      "attack_melee",
+      "death",
+      "idle",
+      "run",
+      "walk"
+    ],
+    "sha256": "13f3d74d90f77b84c7cd713d6c1ed0aab653b2be87f57d65936057c3a41fd474"
+  },
+  {
+    "key": "bull",
+    "source": "https://gitea.wildfiregames.com/0ad/0ad/src/commit/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/art/actors/fauna/bull.xml",
+    "author": "Wildfire Games (https://www.wildfiregames.com/)",
+    "license": "CC BY-SA 3.0",
+    "download": "https://huggingface.co/datasets/codepawl/0ad-art-glb/resolve/main/engine/fauna-bull/fauna-bull.glb",
+    "bytes": 695836,
+    "clips": [
+      "attack_melee",
+      "death",
+      "feeding",
+      "idle",
+      "run",
+      "walk"
+    ],
+    "sha256": "530d633ef47630fa259302428d5daa15f6866b1a8acb3e81fd0efe756e7855b5"
+  }
+]
