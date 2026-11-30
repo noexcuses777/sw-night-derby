@@ -1,0 +1,452 @@
+[
+  {
+    "kind": 0,
+    "type": "초밥걸음 삼관마",
+    "source": "portrait-01.png",
+    "sourceSHA256": "439FE1CABDCD42FD7B9267616AB4D49ABE854172EFE259E00AE98DAB38988E1F",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      467.92,
+      129.92,
+      1168.29,
+      876.21
+    ],
+    "subjectBounds": [
+      0.3542,
+      0.1852,
+      0.7417,
+      0.8667
+    ],
+    "subjectMargins": [
+      0.1816,
+      0.08,
+      0.1816,
+      0.08
+    ],
+    "image": "0.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "8FD4D18FE59471EED1EE23D3C70A53D6E04D343070289F41DDF036F57343AAE6"
+  },
+  {
+    "kind": 1,
+    "type": "장미 가면 백마",
+    "source": "portrait-02.png",
+    "sourceSHA256": "9088BF26C5ACC375B4EC3E3A84D97ED73990B219B9909373C63F5E1B9EC3E78B",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      350.49,
+      118.88,
+      1219.03,
+      914.27
+    ],
+    "subjectBounds": [
+      0.3042,
+      0.1778,
+      0.6958,
+      0.8889
+    ],
+    "subjectMargins": [
+      0.1916,
+      0.08,
+      0.1916,
+      0.08
+    ],
+    "image": "1.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "19F2615DE9AE0080FD25F3E597BB249201A28474F2BCC23DE82839CDD489A6D8"
+  },
+  {
+    "kind": 2,
+    "type": "리젠트 흑마",
+    "source": "portrait-03.png",
+    "sourceSHA256": "C9D438410A83B1B146B14CFA2F7FD724D3C57E78A34FB037DB8E8C03E03202E8",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      387.6,
+      197.66,
+      1104.86,
+      828.64
+    ],
+    "subjectBounds": [
+      0.2792,
+      0.2444,
+      0.7,
+      0.8889
+    ],
+    "subjectMargins": [
+      0.1344,
+      0.08,
+      0.1344,
+      0.08
+    ],
+    "image": "2.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "CFB5304A0D2F293ABCA59146B9EFECA02489C636BDBAEA4543FB5607B9D45C6E"
+  },
+  {
+    "kind": 3,
+    "type": "쌍둥이 리무진마",
+    "source": "portrait-04.png",
+    "sourceSHA256": "7603EB410F141D743CBC94A98B4A34B64478B1CD84008CEEEB13956FDCC349A7",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      345.83,
+      69.36,
+      1276.34,
+      957.26
+    ],
+    "subjectBounds": [
+      0.2333,
+      0.2222,
+      0.7917,
+      0.7926
+    ],
+    "subjectMargins": [
+      0.08,
+      0.1782,
+      0.08,
+      0.1782
+    ],
+    "image": "3.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "9500E2E580D5E8309E6A274F4F6FED6D2D2CE99EA8473154454A96539681B53B"
+  },
+  {
+    "kind": 4,
+    "type": "붉은 망토 뿔말",
+    "source": "portrait-05.png",
+    "sourceSHA256": "52F48FF1FA8A0878ECD456747AAA92A169733615996DFAC021EEDD47C8D1C838",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      396.61,
+      147.43,
+      1142.91,
+      857.19
+    ],
+    "subjectBounds": [
+      0.2792,
+      0.2,
+      0.7292,
+      0.8667
+    ],
+    "subjectMargins": [
+      0.122,
+      0.08,
+      0.122,
+      0.08
+    ],
+    "image": "4.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "F35E9E13F7A54986BE681126B40430DCBB903D18A98D0D25FBE9CDE0022276BB"
+  },
+  {
+    "kind": 5,
+    "type": "사바나 얼룩마",
+    "source": "portrait-06.png",
+    "sourceSHA256": "600CC0B208B396003D3FF8061BDE5492DF366F780BEB61761326D15E1668543F",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      312.08,
+      102.14,
+      1231.71,
+      923.79
+    ],
+    "subjectBounds": [
+      0.2958,
+      0.163,
+      0.6708,
+      0.8815
+    ],
+    "subjectMargins": [
+      0.2077,
+      0.08,
+      0.2077,
+      0.08
+    ],
+    "image": "5.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "5D7CB6F5DD18FD18C888D2C9795818AE29FCABF09084737D25CFC1CBD73CC711"
+  },
+  {
+    "kind": 6,
+    "type": "장대목 경주마",
+    "source": "portrait-07.png",
+    "sourceSHA256": "FB17A1D24EA949DF8A92E65B87FEA926A388DE1312FF6223FF375CBD7BEC33B4",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      340.54,
+      163.41,
+      1142.91,
+      857.19
+    ],
+    "subjectBounds": [
+      0.3042,
+      0.2148,
+      0.6458,
+      0.8815
+    ],
+    "subjectMargins": [
+      0.2131,
+      0.08,
+      0.2131,
+      0.08
+    ],
+    "image": "6.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "5B3D07C1E49995AA54EF2EF77399ABA5125423C02AC9B5C777D7730B2DEE4BB5"
+  },
+  {
+    "kind": 7,
+    "type": "앞뒤짝 조립마",
+    "source": "portrait-08.png",
+    "sourceSHA256": "BE75B776D2CAF3314B2B4B4DCB4AE0ABB3D6055231B67C0E1D59B7DA195B212A",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      382.7,
+      27.82,
+      1210.29,
+      907.71
+    ],
+    "subjectBounds": [
+      0.292,
+      0.093,
+      0.737,
+      0.799
+    ],
+    "subjectMargins": [
+      0.147,
+      0.08,
+      0.147,
+      0.08
+    ],
+    "image": "7.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "58A8CCC6BD81A56DDB2F850BB5CB1D61029FC4B4202217CCB320F7A8ADB5936A"
+  },
+  {
+    "kind": 8,
+    "type": "쌍발 제트 리젠트마",
+    "source": "portrait-09.png",
+    "sourceSHA256": "89E999930F3DF261A9BD62557129582A05B48683CE66D9050EB95869FA380D83",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      388.29,
+      199.18,
+      1079.49,
+      809.61
+    ],
+    "subjectBounds": [
+      0.2625,
+      0.2444,
+      0.7042,
+      0.8741
+    ],
+    "subjectMargins": [
+      0.1072,
+      0.08,
+      0.1072,
+      0.08
+    ],
+    "image": "8.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "A944D85631F060D0E5713F034377CF996FFE86E8C5560377B26799D2530EBF2E"
+  },
+  {
+    "kind": 9,
+    "type": "흉내쟁이 포니",
+    "source": "portrait-10.png",
+    "sourceSHA256": "A7C17525952E5C846C6738711B345D0F825C5526481137614F6CDFD952C668A1",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      466.62,
+      208.05,
+      1066.63,
+      799.97
+    ],
+    "subjectBounds": [
+      0.3083,
+      0.2519,
+      0.7333,
+      0.8741
+    ],
+    "subjectMargins": [
+      0.1175,
+      0.08,
+      0.1175,
+      0.08
+    ],
+    "image": "9.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "249771560C92A76AC7384C30F9DE693A8BE2FE4269F377E19C82FFF67934C0EB"
+  },
+  {
+    "kind": 10,
+    "type": "말가면 코끼리",
+    "source": "portrait-11.png",
+    "sourceSHA256": "1C3ABC1B897D28E59AA3E5556DF05F521A4551F6A8A76B632C867B8EC4D33A85",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      188.57,
+      195.38,
+      1142.91,
+      857.19
+    ],
+    "subjectBounds": [
+      0.1542,
+      0.2444,
+      0.6375,
+      0.9111
+    ],
+    "subjectMargins": [
+      0.094,
+      0.08,
+      0.094,
+      0.08
+    ],
+    "image": "10.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "FD7D536106F4AFCEE0A685C3064FBFEA654ECE691360C7F8C53CEED787F4EE21"
+  },
+  {
+    "kind": 11,
+    "type": "드럼통 종이말",
+    "source": "portrait-12.png",
+    "sourceSHA256": "394B9776E737C0E467D4474C8CB881E5CDF53AFCD710CCE8B36C8E854A6EF761",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      443.31,
+      60.54,
+      1257.26,
+      942.94
+    ],
+    "subjectBounds": [
+      0.3208,
+      0.1259,
+      0.7958,
+      0.8593
+    ],
+    "subjectMargins": [
+      0.1373,
+      0.08,
+      0.1373,
+      0.08
+    ],
+    "image": "11.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "0967C6590FE51CBB6C93BFE09F3773809FE0CE4853A825347C2771843D11808D"
+  },
+  {
+    "kind": 12,
+    "type": "동전 태엽 목마",
+    "source": "portrait-13.png",
+    "sourceSHA256": "CFE21C588EE9F3B92BA6E084A9AE26C142986EFA39C35AE3D3431431D47ACADD",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      363.17,
+      88.33,
+      1193.66,
+      895.24
+    ],
+    "subjectBounds": [
+      0.3042,
+      0.1481,
+      0.6958,
+      0.8444
+    ],
+    "subjectMargins": [
+      0.1851,
+      0.08,
+      0.1851,
+      0.08
+    ],
+    "image": "12.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "02CAE9E9620E7B814B169CE9DE69D966B4A66CD0EAF0A849A64D18831D5844ED"
+  },
+  {
+    "kind": 13,
+    "type": "삼륜 변신 경주마",
+    "source": "portrait-14.png",
+    "sourceSHA256": "A9437D17D582BB22E2C9436B65AFD800603100A013379E2FEE150745F24A98F1",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      471.69,
+      125.74,
+      1104.69,
+      828.51
+    ],
+    "subjectBounds": [
+      0.2917,
+      0.1852,
+      0.775,
+      0.8148
+    ],
+    "subjectMargins": [
+      0.08,
+      0.0896,
+      0.08,
+      0.0896
+    ],
+    "image": "13.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "61F18AEEB7785244593441113673176F20E84CDBD34235C9C75122CBF7BFAC73"
+  },
+  {
+    "kind": 14,
+    "type": "쌍마 기수교대조",
+    "source": "portrait-15.png",
+    "sourceSHA256": "4A0572EDF7AA602D0FBFB45BF9BEDA716A2F612B1CCC2B84961000B438436F30",
+    "sourceWidth": 1920,
+    "sourceHeight": 1080,
+    "crop": [
+      440.85,
+      151.71,
+      1107.43,
+      830.57
+    ],
+    "subjectBounds": [
+      0.297,
+      0.202,
+      0.739,
+      0.848
+    ],
+    "subjectMargins": [
+      0.1168,
+      0.08,
+      0.1168,
+      0.08
+    ],
+    "image": "14.jpg",
+    "width": 960,
+    "height": 720,
+    "sha256": "C1729DCD6D6467635351C1DEA972CD73122EDA946AB0062353E56ABD5CC76005"
+  }
+]

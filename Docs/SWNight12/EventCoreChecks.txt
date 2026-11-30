@@ -1,0 +1,16 @@
+PASS continuous corner lean at 144 Hz, max change 0.178848 degrees/frame.
+PASS legacy packaged 12-team save: names, saved clock, previous rules, interpolated finish and ranking.
+PASS 896 fields, 7616 finishers; winners cover all 15 types.
+PASS all saved samples keep side-by-side runners inside turf rails; 491 split-shell stops leave space for the measured 1.65m / 0.91m fall envelope.
+First/last finishing times across runs 69.6081 .. 72.2431 s. Top-two gap 4.994 .. 13.995 ms. Furthest second nose at first crossing 25.901 cm. Third at most 0.164802 s.
+811 races changed leader after 8 seconds. Sampled speeds past 4s (includes tumble) 0 .. 25.636 m/s.
+PASS 180 alternate barrel spills, 508 on-track S-chases; individual signatures/finales, lane lengths, full motion+name+clock round-trip, 144 Hz replay and damaged-recording backup.
+Middle spread over 64 full fields: median 27.432 m; 95th percentile 34.775 m; max 40.075 m. Maximum 50ms speed change 2.02 m/s from 480 to 1070 m. Release 15-team rehearsal spread:
+  480 m: 29.191 m
+  532 m: 20.153 m
+  650 m: 26.459 m
+  740 m: 30.204 m
+  866 m: 32.124 m
+  1000 m: 30.992 m
+  1070 m: 29.665 m
+PASS full 15-team native recording, split costume vertex sweep at 144 Hz. Smallest clearance to either rail: 18.9 cm.

@@ -1,0 +1,18 @@
+{
+  "game_window_resolution": [
+    1920,
+    1080
+  ],
+  "game_jpeg_count": 2892,
+  "actual_recorded_seconds": 143.192382,
+  "unique_source_images_in_movie": 2892,
+  "median_source_interval_seconds": 0.041195499999986396,
+  "longest_source_interval_seconds": 0.8554491999999954,
+  "first_image_seconds": 0.0001545,
+  "final_image_to_record_stop_seconds": 0.0785714000000155,
+  "output_fps": 24,
+  "decoded_frames": 3437,
+  "game_master_mix": true,
+  "input_audio_rate": 48000,
+  "note": "Frames are placed on their actual wall-clock timestamps. The previous image is held when the game, GPU or capture writer supplied no new image."
+}

@@ -1,0 +1,66 @@
+{
+  "map": "/Game/Maps/DerbyPark",
+  "reopened": true,
+  "turf": [
+    "FestivalTurf00",
+    "FestivalTurf01",
+    "FestivalTurf02",
+    "FestivalTurf03",
+    "FestivalTurf04",
+    "FestivalTurf05",
+    "FestivalTurf06",
+    "FestivalTurf07",
+    "FestivalTurf08",
+    "FestivalTurf09",
+    "FestivalTurf10",
+    "FestivalTurf11"
+  ],
+  "mapGameModeOverride": null,
+  "newProps": {
+    "TerracePlanter": 58,
+    "FestivalPennants": 38,
+    "BroadcastShelter": 5
+  },
+  "garden": {
+    "newTrees": 672,
+    "originalTrees": 140,
+    "hedgeGroups": 532,
+    "grassGroups": 1150,
+    "wildflowerGroups": 99,
+    "groups": {
+      "Copse/ParkOak": 222,
+      "Copse/ParkPine": 148,
+      "Copse/ParkPoplar": 122,
+      "Hedge/CourseHedgerow": 532,
+      "Meadow/CourseSedges": 1150,
+      "Meadow/CourseWildflowers": 99,
+      "Woodland/ParkOak": 69,
+      "Woodland/ParkPine": 57,
+      "Woodland/ParkPoplar": 54
+    },
+    "lodCountPerNewMesh": 3,
+    "nativeTreeLODs": {
+      "ParkOak": 3,
+      "ParkPoplar": 3,
+      "ParkPine": 3
+    },
+    "linearTurfTint": {
+      "Turf": [
+        0.108,
+        0.245,
+        0.105
+      ],
+      "Lawn": [
+        0.112,
+        0.252,
+        0.102
+      ],
+      "LawnLight": [
+        0.159,
+        0.309,
+        0.132
+      ]
+    }
+  },
+  "actorLabel": "SW Night Derby \u00b7 \ub0a8\uce21 \uad00\ub78c\uc11d"
+}

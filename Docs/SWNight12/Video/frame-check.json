@@ -1,0 +1,248 @@
+{
+  "samples": 40,
+  "medianAbsoluteRGBError": 3.233,
+  "worstMeanAbsoluteRGBError": 3.399,
+  "comparison": "0..255 sRGB, 320x180 area averages; matching local decoded timestamp within one 24 fps frame",
+  "scenes": {
+    "01-personal": {
+      "seconds": 0.97,
+      "meanAbsoluteRGBError": 3.125,
+      "videoFrameOffset": 0,
+      "source": "00008.jpg"
+    },
+    "02-admin": {
+      "seconds": 4.11,
+      "meanAbsoluteRGBError": 3.013,
+      "videoFrameOffset": 0,
+      "source": "00077.jpg"
+    },
+    "03-choices": {
+      "seconds": 4.76,
+      "meanAbsoluteRGBError": 2.999,
+      "videoFrameOffset": 0,
+      "source": "00087.jpg"
+    },
+    "04-locked": {
+      "seconds": 5.69,
+      "meanAbsoluteRGBError": 2.94,
+      "videoFrameOffset": 0,
+      "source": "00104.jpg"
+    },
+    "05-roster": {
+      "seconds": 6.69,
+      "meanAbsoluteRGBError": 2.971,
+      "videoFrameOffset": 0,
+      "source": "00122.jpg"
+    },
+    "curve": {
+      "seconds": 66.43,
+      "meanAbsoluteRGBError": 3.271,
+      "videoFrameOffset": 0,
+      "source": "01282.jpg"
+    },
+    "drone": {
+      "seconds": 120.61,
+      "meanAbsoluteRGBError": 3.24,
+      "videoFrameOffset": 0,
+      "source": "02413.jpg"
+    },
+    "front-three": {
+      "seconds": 125.5,
+      "meanAbsoluteRGBError": 3.101,
+      "videoFrameOffset": 0,
+      "source": "02509.jpg"
+    },
+    "grid": {
+      "seconds": 50.96,
+      "meanAbsoluteRGBError": 3.272,
+      "videoFrameOffset": 0,
+      "source": "00999.jpg"
+    },
+    "intro-01": {
+      "seconds": 8.86,
+      "meanAbsoluteRGBError": 3.26,
+      "videoFrameOffset": 0,
+      "source": "00155.jpg"
+    },
+    "intro-02": {
+      "seconds": 11.74,
+      "meanAbsoluteRGBError": 3.248,
+      "videoFrameOffset": 0,
+      "source": "00213.jpg"
+    },
+    "intro-03": {
+      "seconds": 14.68,
+      "meanAbsoluteRGBError": 3.209,
+      "videoFrameOffset": 0,
+      "source": "00272.jpg"
+    },
+    "intro-04": {
+      "seconds": 17.66,
+      "meanAbsoluteRGBError": 3.223,
+      "videoFrameOffset": 0,
+      "source": "00330.jpg"
+    },
+    "intro-05": {
+      "seconds": 20.59,
+      "meanAbsoluteRGBError": 3.234,
+      "videoFrameOffset": 0,
+      "source": "00388.jpg"
+    },
+    "intro-06": {
+      "seconds": 23.46,
+      "meanAbsoluteRGBError": 3.251,
+      "videoFrameOffset": 0,
+      "source": "00447.jpg"
+    },
+    "intro-07": {
+      "seconds": 26.29,
+      "meanAbsoluteRGBError": 3.24,
+      "videoFrameOffset": 0,
+      "source": "00505.jpg"
+    },
+    "intro-08": {
+      "seconds": 29.17,
+      "meanAbsoluteRGBError": 3.23,
+      "videoFrameOffset": 0,
+      "source": "00564.jpg"
+    },
+    "intro-09": {
+      "seconds": 32.08,
+      "meanAbsoluteRGBError": 3.191,
+      "videoFrameOffset": 0,
+      "source": "00622.jpg"
+    },
+    "intro-10": {
+      "seconds": 34.95,
+      "meanAbsoluteRGBError": 3.232,
+      "videoFrameOffset": 0,
+      "source": "00680.jpg"
+    },
+    "intro-11": {
+      "seconds": 37.87,
+      "meanAbsoluteRGBError": 3.185,
+      "videoFrameOffset": 0,
+      "source": "00737.jpg"
+    },
+    "intro-12": {
+      "seconds": 40.72,
+      "meanAbsoluteRGBError": 3.278,
+      "videoFrameOffset": 0,
+      "source": "00794.jpg"
+    },
+    "intro-13": {
+      "seconds": 43.56,
+      "meanAbsoluteRGBError": 3.25,
+      "videoFrameOffset": 0,
+      "source": "00853.jpg"
+    },
+    "intro-14": {
+      "seconds": 46.42,
+      "meanAbsoluteRGBError": 3.207,
+      "videoFrameOffset": 0,
+      "source": "00912.jpg"
+    },
+    "intro-15": {
+      "seconds": 49.25,
+      "meanAbsoluteRGBError": 3.262,
+      "videoFrameOffset": 0,
+      "source": "00970.jpg"
+    },
+    "midfield-late": {
+      "seconds": 105.73,
+      "meanAbsoluteRGBError": 3.303,
+      "videoFrameOffset": 0,
+      "source": "02074.jpg"
+    },
+    "midfield": {
+      "seconds": 86.5,
+      "meanAbsoluteRGBError": 3.322,
+      "videoFrameOffset": 0,
+      "source": "01645.jpg"
+    },
+    "overview": {
+      "seconds": 64.29,
+      "meanAbsoluteRGBError": 3.201,
+      "videoFrameOffset": 0,
+      "source": "01243.jpg"
+    },
+    "photo-approach": {
+      "seconds": 128.32,
+      "meanAbsoluteRGBError": 3.178,
+      "videoFrameOffset": 0,
+      "source": "02565.jpg"
+    },
+    "photo-line": {
+      "seconds": 136.74,
+      "meanAbsoluteRGBError": 3.192,
+      "videoFrameOffset": 0,
+      "source": "02754.jpg"
+    },
+    "result": {
+      "seconds": 141.51,
+      "meanAbsoluteRGBError": 3.031,
+      "videoFrameOffset": 0,
+      "source": "02856.jpg"
+    },
+    "split-first": {
+      "seconds": 53.98,
+      "meanAbsoluteRGBError": 3.272,
+      "videoFrameOffset": 0,
+      "source": "01060.jpg"
+    },
+    "split-last": {
+      "seconds": 63.29,
+      "meanAbsoluteRGBError": 3.214,
+      "videoFrameOffset": 0,
+      "source": "01237.jpg"
+    },
+    "split-middle": {
+      "seconds": 58.72,
+      "meanAbsoluteRGBError": 3.269,
+      "videoFrameOffset": 0,
+      "source": "01151.jpg"
+    },
+    "sprint": {
+      "seconds": 123.0,
+      "meanAbsoluteRGBError": 3.193,
+      "videoFrameOffset": 0,
+      "source": "02460.jpg"
+    },
+    "title": {
+      "seconds": 0.43,
+      "meanAbsoluteRGBError": 3.13,
+      "videoFrameOffset": 0,
+      "source": "00003.jpg"
+    },
+    "tumble-brace": {
+      "seconds": 72.03,
+      "meanAbsoluteRGBError": 3.337,
+      "videoFrameOffset": 0,
+      "source": "01400.jpg"
+    },
+    "tumble-rejoin": {
+      "seconds": 76.68,
+      "meanAbsoluteRGBError": 3.32,
+      "videoFrameOffset": 0,
+      "source": "01459.jpg"
+    },
+    "tumble-running": {
+      "seconds": 78.13,
+      "meanAbsoluteRGBError": 3.304,
+      "videoFrameOffset": 0,
+      "source": "01469.jpg"
+    },
+    "tumble-split": {
+      "seconds": 73.68,
+      "meanAbsoluteRGBError": 3.399,
+      "videoFrameOffset": 0,
+      "source": "01428.jpg"
+    },
+    "tumble": {
+      "seconds": 75.1,
+      "meanAbsoluteRGBError": 3.348,
+      "videoFrameOffset": 0,
+      "source": "01445.jpg"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "scene": "intro-01.png",
+    "before": {
+      "pixels": 11704,
+      "frameBox": [
+        1286,
+        745,
+        1594,
+        896
+      ],
+      "meanSRGB": [
+        173.11,
+        193.43,
+        163.4
+      ],
+      "meanRec709CodeLuma": 186.94,
+      "meanHSVSaturationPercent": 15.53,
+      "sha256": "82D65AF4381D73AFDF3AA3B5CE318207198750C1DF69FA3649C733B68CFF1DA5"
+    },
+    "after": {
+      "pixels": 11704,
+      "frameBox": [
+        1286,
+        745,
+        1594,
+        896
+      ],
+      "meanSRGB": [
+        111.91,
+        147.46,
+        94.39
+      ],
+      "meanRec709CodeLuma": 136.07,
+      "meanHSVSaturationPercent": 36.0,
+      "sha256": "81D58E781C24A7602DF45BA3F28E36828AF6982D6056FF4453ED09E4A4F74DE4"
+    },
+    "relativeCodeLumaChangePercent": -27.21
+  },
+  {
+    "scene": "curve.png",
+    "before": {
+      "pixels": 9752,
+      "frameBox": [
+        58,
+        788,
+        269,
+        972
+      ],
+      "meanSRGB": [
+        139.2,
+        171.18,
+        123.99
+      ],
+      "meanRec709CodeLuma": 160.97,
+      "meanHSVSaturationPercent": 27.62,
+      "sha256": "4B03638DEB005E40B6E73206FD4E1E1ACA6D8D67092A474B8FA5AD81939A5397"
+    },
+    "after": {
+      "pixels": 9752,
+      "frameBox": [
+        58,
+        788,
+        269,
+        972
+      ],
+      "meanSRGB": [
+        86.79,
+        130.3,
+        62.32
+      ],
+      "meanRec709CodeLuma": 116.14,
+      "meanHSVSaturationPercent": 52.33,
+      "sha256": "512C82D3688588738218C47897E486F41D0FE2098C819121EC1946D2CD66E22C"
+    },
+    "relativeCodeLumaChangePercent": -27.85
+  }
+]

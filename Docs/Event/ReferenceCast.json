@@ -1,0 +1,102 @@
+{
+  "species": {
+    "Bell": {
+      "clips": {
+        "Idle": 2.6666667461395264,
+        "Run": 0.8333333134651184
+      }
+    },
+    "Tempo": {
+      "clips": {
+        "Idle": 2.0,
+        "Run": 0.3333333432674408
+      }
+    },
+    "Tuba": {
+      "clips": {
+        "Idle": 1.6666666269302368,
+        "Run": 0.8333333134651184
+      }
+    }
+  },
+  "variants": {
+    "Limo": {
+      "clips": {
+        "Idle": 2.0,
+        "Gallop": 0.5833333134651184
+      },
+      "roles": {
+        "coat": [
+          0
+        ],
+        "cloth": [
+          2
+        ]
+      }
+    },
+    "Tower": {
+      "clips": {
+        "Idle": 2.0,
+        "Gallop": 0.5833333134651184
+      },
+      "roles": {
+        "coat": [
+          0
+        ],
+        "cloth": [
+          2
+        ]
+      }
+    },
+    "Pony": {
+      "clips": {
+        "Idle": 2.0,
+        "Gallop": 0.5833333134651184
+      },
+      "roles": {
+        "coat": [
+          0
+        ],
+        "cloth": [
+          2
+        ]
+      }
+    }
+  },
+  "geometry": [
+    "ParadeBody",
+    "ParadeHead",
+    "ParadeLeg",
+    "SaddleNumber",
+    "MeadowTurf",
+    "TerracePlanter",
+    "BroadcastShelter",
+    "FestivalPennants",
+    "GoldBeat",
+    "DrumBody",
+    "MatadorCloth",
+    "EquinePad",
+    "Petal",
+    "RoseMask",
+    "RoseWrap",
+    "RegentMane",
+    "GoldRegent",
+    "HighBars",
+    "TurboFairing",
+    "FestivalTurf00",
+    "FestivalTurf01",
+    "FestivalTurf02",
+    "FestivalTurf03",
+    "FestivalTurf04",
+    "FestivalTurf05",
+    "FestivalTurf06",
+    "FestivalTurf07",
+    "FestivalTurf08",
+    "FestivalTurf09",
+    "FestivalTurf10",
+    "FestivalTurf11"
+  ],
+  "ok": true,
+  "horseMask": "/Game/Characters/FestivalHorses/TrunkHorseMask.TrunkHorseMask",
+  "maskLengthCm": 64.86260795593262
+}

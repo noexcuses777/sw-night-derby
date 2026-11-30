@@ -1,0 +1,39 @@
+{
+  "Horse": {
+    "wheelbaseCm": 129.8,
+    "earHeightCm": 208.6,
+    "noseXcm": 160.1,
+    "noseZcm": 170.8,
+    "outfits": [
+      "QuiltedPad"
+    ]
+  },
+  "Limo": {
+    "wheelbaseCm": 290.8,
+    "earHeightCm": 208.6,
+    "noseXcm": 240.1,
+    "noseZcm": 170.8,
+    "outfits": [
+      "QuiltedPad",
+      "RearQuiltedPad"
+    ]
+  },
+  "Tower": {
+    "wheelbaseCm": 129.8,
+    "earHeightCm": 332.6,
+    "noseXcm": 182.1,
+    "noseZcm": 294.8,
+    "outfits": [
+      "QuiltedPad"
+    ]
+  },
+  "Pony": {
+    "wheelbaseCm": 89.5,
+    "earHeightCm": 159.0,
+    "noseXcm": 127.9,
+    "noseZcm": 124.6,
+    "outfits": [
+      "QuiltedPad"
+    ]
+  }
+}

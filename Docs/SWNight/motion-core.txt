@@ -1,0 +1,5 @@
+PASS continuous corner lean at 144 Hz, max change 0.126255 degrees/frame.
+PASS 704 fields, 4928 finishers; winners cover all 12 types.
+First/last finishing times across runs 67.6766 .. 73.8606 s. Top-two gap 5.007 .. 14.016 ms. Furthest second nose at first crossing 27.4104 cm. Third at most 0.164747 s.
+610 races changed leader after 8 seconds. Sampled speeds past 4s (includes tumble) 3.146 .. 25.15 m/s.
+PASS 115 alternate barrel spills, 403 on-track S-chases; individual signatures/finales, lane lengths, full motion+name+clock round-trip, 144 Hz replay and damaged-recording backup.
